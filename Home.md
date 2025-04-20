@@ -6,4 +6,7 @@
 
 [OIR Part 1 部分翻訳](./OIR_Part1_JapaneseTranslation.md)
 
+[OIR Part 3, 11. POLONIUM (Z=84)](OIR_Part3_Polonium(Z=84).md)
+
+
 [OIR Data Viewer Help記載内容](./OIR_Data_Viewer_Help.md)
